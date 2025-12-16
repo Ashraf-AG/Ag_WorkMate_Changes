@@ -210,22 +210,6 @@
 				},
 
 				{
-                    "_Type": "Fragment",
-                    "Fragment": "/SAPAssetManager/Pages/Fragments/Notification/NotificationSection.fragment",
-                    "Properties": {
-                        "Target": {
-                            "EntitySet" : "{{#Property:@odata.readLink}}/Notification",
-                            "Service" : "/SAPAssetManager/Services/AssetManager.service",
-                            "QueryOptions" : "/SAPAssetManager/Rules/Notifications/NotificationsListViewQueryOption.js"
-                        },
-                        "ObjectCell": {
-                            "DetailImage": "$(PLT, /SAPAssetManager/Images/DetailImages/Notification.png, /SAPAssetManager/Images/DetailImages/Notification.android.png)",
-                            "PreserveIconStackSpacing": false
-                        }
-                    }
-                },
-
-				{
 					"Separators": {
 						"ControlSeparator": false
 					},
@@ -343,7 +327,7 @@
 							"Styles": {
 								"Subhead": "wdSHText",
 								"Title": "wdCardTitle",
-								"BackgroundColor": "wdCardBG5"
+								"BackgroundColor": "wdCardBG4"
 							}
 						},
 						{
@@ -363,7 +347,7 @@
 							"Styles": {
 								"Subhead": "wdSHText",
 								"Title": "wdCardTitle",
-								"BackgroundColor": "wdCardBG3"
+								"BackgroundColor": "wdCardBG5"
 							}
 						},
 						{
@@ -383,7 +367,7 @@
 							"Styles": {
 								"Subhead": "wdSHText",
 								"Title": "wdCardTitle",
-								"BackgroundColor": "wdCardBG4"
+								"BackgroundColor": "wdCardBG2"
 							}
 						},
 						{
@@ -403,7 +387,27 @@
 							"Styles": {
 								"Subhead": "wdSHText",
 								"Title": "wdCardTitle",
-								"BackgroundColor": "wdCardBG2"
+								"BackgroundColor": "wdCardBG3"
+							}
+						},
+						{
+							"_Type": "Control.Type.ObjectCard",
+							"_Name": "ObjectCard10",
+							"Visible": true,
+							"Title": "$(L,notifications)",
+							"DetailImage": "/SAPAssetManager/Images/notifications.android.dark.png",
+							"DetailImageIsCircular": true,
+							"OnPress": "/SmartInspections/Rules/2405/Notification/NotificationsListViewNav.js",
+							"PrimaryAction": {
+								"Visible": false
+							},
+							"SecondaryAction": {
+								"Visible": false
+							},
+							"Styles": {
+								"Subhead": "wdSHText",
+								"Title": "wdCardTitle",
+								"BackgroundColor": "wdCardBG1"
 							}
 						},
 						{

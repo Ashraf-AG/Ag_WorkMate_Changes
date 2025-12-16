@@ -1,0 +1,15 @@
+{
+    "AccessoryType": "DisclosureIndicator",
+    "Icons": "/SAPAssetManager/Rules/Notifications/ListView/NotificationListViewIconImages.js", 
+    "Title": "{NotificationDescription}",
+    "Subhead": "{NotificationNumber}",
+    "Footnote": "{RequiredEndDate}",
+    "StatusText": "{PriorityDescription}", 
+    "OnPress": "/SmartInspections/Rules/2405/Notification/NotificationDetailsNav.js",
+    "PreserveIconStackSpacing":false,
+    "Target": {
+        "EntitySet" : "{{#Property:@odata.readLink}}/NotifHeader_Nav",
+        "Service" : "/SAPAssetManager/Services/AssetManager.service",
+        "QueryOptions" : "/SAPAssetManager/Rules/Notifications/NotificationsListViewQueryOption.js"
+    }
+}

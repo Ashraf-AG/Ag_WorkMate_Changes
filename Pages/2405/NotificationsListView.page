@@ -1,0 +1,52 @@
+{
+	"Caption": "Notifications",
+	"Controls": [
+		{
+			"_Type": "Control.Type.SectionedTable",
+			"Sections": [
+				{
+                    "Header": {
+                        "Caption": "Notifications"
+                    },
+                    "EmptySection": {
+                        "Caption": "$(L,no_pending_notifications_available)"
+
+                    },
+                    "MaxItemCount": 3,
+                    "ObjectCell": "/SmartInspections/Pages/2405/NotificationHistoryObjectCell.fragment",
+                    "Footer": {
+                        "Caption": "$(L,see_all)",
+                        "AccessoryType": "DisclosureIndicator",
+                        "FooterStyle": "Attribute",
+                        "AttributeLabel": "/SAPAssetManager/Rules/Notifications/RelatedNotifications/PendingNotificationCount.js",
+                        "OnPress": "/SAPAssetManager/Rules/Notifications/RelatedNotifications/PendingNotificationsNav.js"
+                    },
+                    "Target": {
+                        "EntitySet": "/SAPAssetManager/Rules/Notifications/RelatedNotifications/NotificationHistoryEntitySet.js",
+                        "Service": "/SAPAssetManager/Services/AssetManager.service",
+                        "QueryOptions":"/SAPAssetManagerExt/Rules/2405/Notification/NotificationQuery.js"
+                    },
+                    "_Name": "NotificationListViewSection",
+                    "_Type": "Section.Type.ObjectTable"
+                },
+                {
+                    "_Type": "Fragment",
+                    "Fragment": "/SAPAssetManager/Pages/Fragments/Notification/NotificationSection.fragment",
+                    "Properties": {
+                        "Target": {
+                            "EntitySet" : "{{#Property:@odata.readLink}}/Notification",
+                            "Service" : "/SAPAssetManager/Services/AssetManager.service",
+                            "QueryOptions" : "/SAPAssetManager/Rules/Notifications/NotificationsListViewQueryOption.js"
+                        },
+                        "ObjectCell": {
+                            "DetailImage": "$(PLT, /SAPAssetManager/Images/DetailImages/Notification.png, /SAPAssetManager/Images/DetailImages/Notification.android.png)",
+                            "PreserveIconStackSpacing": false
+                        }
+                    }
+                }
+			]
+		}
+	],
+	"_Type": "Page",
+	"_Name": "RelatedNotificationListViewPage"
+}

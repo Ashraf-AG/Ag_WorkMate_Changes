@@ -19,6 +19,10 @@ export default function SIDetailAction(clientAPI, psCallFrom) {
             workOrderContextAPI.executeAction("/SmartInspections/Actions/WorkMate/FullDetailsToNONWMwoPage.action");
             break;
 
+        case "WO_NOTIFICATION":
+            workOrderContextAPI.executeAction("/SmartInspections/Actions/2405/NotifListView.action");
+            break;    
+
         default: return "";
     }
 }
