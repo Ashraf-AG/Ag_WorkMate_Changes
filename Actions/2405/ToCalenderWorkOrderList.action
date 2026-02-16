@@ -1,0 +1,5 @@
+{
+	"_Type": "Action.Type.Navigation",
+	"PageToOpen": "/SmartInspections/Pages/2405/Overview/CalenderWorkOrderList.page",
+	"NavigationType": "Cross"
+}

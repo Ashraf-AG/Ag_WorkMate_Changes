@@ -36,17 +36,18 @@ export default async function WorkOrdersListViewQueryOptionWrapper(clientAPI) {
         if (orders.length === 0) {
             siFilter = trigger === 'INSPECTIONS'
                 ? "OrderId eq '1234564'"
-                : "OrderId ne '1234564'";
-        } else {
-            siFilter = orders
-                .map(id => trigger === 'INSPECTIONS'
+                 : "OrderId ne '1234564'";
+         } else {
+             siFilter = orders
+                 .map(id => trigger === 'INSPECTIONS'
                     ? `OrderId eq '${id}'`
-                    : `OrderId ne '${id}'`
-                )
-                .join(trigger === 'INSPECTIONS' ? ' or ' : ' and ');
-        }
-        builder.filter(siFilter);
-    }
+                     : `OrderId ne '${id}'`
+               )
+              .join(trigger === 'INSPECTIONS' ? ' or ' : ' and ');
+         }
+       builder.filter(siFilter);
+     }
+
 
     // Apply FSM filter for Field Service Technicians
     if (PersonaLibrary.isFieldServiceTechnician(clientAPI)) {

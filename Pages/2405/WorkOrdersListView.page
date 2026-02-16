@@ -65,7 +65,7 @@
 					"HighlightSelectedItem": false
 				}
 			],
-			"Filters": "/SAPAssetManager/Rules/WorkOrders/ListView/WorkOrdersListViewDefaultFilters.js"
+			"Filters": "/SmartInspections/Rules/2405/WOListViewFilter/WorkOrdersListViewDefaultFilters.js"
 		}
 	],
 	"_Type": "Page",

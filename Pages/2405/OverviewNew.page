@@ -142,19 +142,38 @@
 				{
 					"Separators": {
 						"TopSectionSeparator": false,
-						"BottomSectionSeparator": false,
-						"HeaderSeparator": false,
-						"FooterSeparator": false,
+						"BottomSectionSeparator": true,
+						"HeaderSeparator": true,
+						"FooterSeparator": true,
 						"ControlSeparator": true
 					},
 					"_Type": "Section.Type.ObjectCardCollection",
-					"DataSubscriptions": "/SAPAssetManager/Rules/Common/DataSubscriptions.js",
-					"_Name": "SectionObjectCardCollection0",
+					"_Name": "SectionObjectCardCollection5",
 					"Visible": true,
 					"EmptySection": {
 						"FooterVisible": false
 					},
 					"Cards": [
+						{
+							"_Type": "Control.Type.ObjectCard",
+							"_Name": "ObjectCard25",
+							"Visible": true,
+							"Title": "Weekly",
+							"DetailImage": "/SmartInspections/Images/calendarimg.Dark.png",
+							"DetailImageIsCircular": true,
+							"OnPress": "/SmartInspections/Actions/2405/WeekelyCalender.action",
+							"PrimaryAction": {
+								"Visible": false
+							},
+							"SecondaryAction": {
+								"Visible": false
+							},
+							"Styles": {
+								"Subhead": "ovpCardTitle",
+								"Title": "ovpCardTitle",
+								"BackgroundColor": "ovpCardBG1"
+							}
+						},
 						{
 							"_Type": "Control.Type.ObjectCard",
 							"_Name": "ObjectCard0",
@@ -175,8 +194,28 @@
 								"Title": "ovpCardTitle",
 								"BackgroundColor": "ovpCardBG1"
 							}
-						},
-
+						}
+					],
+					"Layout": {
+						"LayoutType": "HorizontalScroll"
+					}
+				},
+				{
+					"Separators": {
+						"TopSectionSeparator": false,
+						"BottomSectionSeparator": false,
+						"HeaderSeparator": false,
+						"FooterSeparator": false,
+						"ControlSeparator": true
+					},
+					"_Type": "Section.Type.ObjectCardCollection",
+					"DataSubscriptions": "/SAPAssetManager/Rules/Common/DataSubscriptions.js",
+					"_Name": "SectionObjectCardCollection0",
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"Cards": [
 						{
 							"_Type": "Control.Type.ObjectCard",
 							"_Name": "ObjectCard12",
@@ -186,6 +225,27 @@
 							"DetailImage": "/SAPAssetManager/Images/notifications.android.dark.png",
 							"DetailImageIsCircular": true,
 							"OnPress": "/SAPAssetManager/Rules/Notifications/NotificationsListViewNav.js",
+							"PrimaryAction": {
+								"Visible": false
+							},
+							"SecondaryAction": {
+								"Visible": false
+							},
+							"Styles": {
+								"Subhead": "ovpCardTitle",
+								"Title": "ovpCardTitle",
+								"BackgroundColor": "ovpCardBG1"
+							}
+						},
+						{
+							"_Type": "Control.Type.ObjectCard",
+							"_Name": "ObjectCard11",
+							"Visible": true,
+							"Title": "$(L,'operations')",
+							"Subhead": "/SAPAssetManager/Rules/Operations/OperationCount.js",
+							"DetailImage": "/SAPAssetManager/Images/operations.android.dark.png",
+							"DetailImageIsCircular": true,
+							"OnPress": "/SAPAssetManager/Rules/WorkOrders/Operations/OperationsListViewNav.js",
 							"PrimaryAction": {
 								"Visible": false
 							},
@@ -221,28 +281,6 @@
 					"Cards": [
 						{
 							"_Type": "Control.Type.ObjectCard",
-							"_Name": "ObjectCard11",
-							"Visible": true,
-							"Title": "$(L,'operations')",
-							"Subhead": "/SAPAssetManager/Rules/Operations/OperationCount.js",
-							"DetailImage": "/SAPAssetManager/Images/operations.android.dark.png",
-							"DetailImageIsCircular": true,
-							"OnPress": "/SAPAssetManager/Rules/WorkOrders/Operations/OperationsListViewNav.js", 
-							"PrimaryAction": {
-								"Visible": false
-							},
-							"SecondaryAction": {
-								"Visible": false
-							},
-							"Styles": {
-								"Subhead": "ovpCardTitle",
-								"Title": "ovpCardTitle",
-								"BackgroundColor": "ovpCardBG1"
-							}
-						},
-
-						{
-							"_Type": "Control.Type.ObjectCard",
 							"_Name": "ObjectCard7",
 							"Visible": true,
 							"Title": "Inspections / Checklist",
@@ -261,8 +299,28 @@
 								"Title": "ovpCardTitle",
 								"BackgroundColor": "ovpCardBG1"
 							}
+						},
+						{
+							"_Type": "Control.Type.ObjectCard",
+							"_Name": "ObjectCard20",
+							"Visible": true,
+							"Title": "$(L,functional_locations)",
+							"Subhead": "/SAPAssetManager/Rules/FunctionalLocation/FunctionalLocationCount.js",
+							"DetailImage": "/SAPAssetManager/Images/functionallocations.android.dark.png",
+							"DetailImageIsCircular": true,
+							"OnPress": "/SAPAssetManager/Rules/FunctionalLocation/FunctionalLocationListViewNav.js",
+							"PrimaryAction": {
+								"Visible": false
+							},
+							"SecondaryAction": {
+								"Visible": false
+							},
+							"Styles": {
+								"Subhead": "ovpCardTitle",
+								"Title": "ovpCardTitle",
+								"BackgroundColor": "ovpCardBG1"
+							}
 						}
-
 					],
 					"Layout": {
 						"LayoutType": "HorizontalScroll"
@@ -286,13 +344,13 @@
 					"Cards": [
 						{
 							"_Type": "Control.Type.ObjectCard",
-							"_Name": "ObjectCard20",
+							"_Name": "ObjectCard19",
 							"Visible": true,
-							"Title": "$(L,functional_locations)",
-							"Subhead": "/SAPAssetManager/Rules/FunctionalLocation/FunctionalLocationCount.js",
-							"DetailImage": "/SAPAssetManager/Images/functionallocations.android.dark.png",
+							"Title": "$(L,equipment)",
+							"Subhead": "/SAPAssetManager/Rules/Equipment/EquipmentCount.js",
+							"DetailImage": "/SAPAssetManager/Images/equipment.android.dark.png",
 							"DetailImageIsCircular": true,
-							"OnPress": "/SAPAssetManager/Rules/FunctionalLocation/FunctionalLocationListViewNav.js",
+							"OnPress": "/SAPAssetManager/Rules/Equipment/EquipmentListViewNav.js",
 							"PrimaryAction": {
 								"Visible": false
 							},
@@ -307,13 +365,13 @@
 						},
 						{
 							"_Type": "Control.Type.ObjectCard",
-							"_Name": "ObjectCard19",
+							"_Name": "ObjectCard24",
 							"Visible": true,
-							"Title": "$(L,equipment)",
-							"Subhead": "/SAPAssetManager/Rules/Equipment/EquipmentCount.js",
-							"DetailImage": "/SAPAssetManager/Images/equipment.android.dark.png",
+							"Title": "$(L,reminders)",
+							"Subhead": "/SAPAssetManager/Rules/OverviewPage/OverviewPageRemindersCount.js",
+							"DetailImage": "/SAPAssetManager/Images/reminders.android.dark.png",
 							"DetailImageIsCircular": true,
-							"OnPress": "/SAPAssetManager/Rules/Equipment/EquipmentListViewNav.js",
+							"OnPress": "/SAPAssetManager/Actions/Reminders/RemindersListViewNav.action",
 							"PrimaryAction": {
 								"Visible": false
 							},
@@ -346,28 +404,7 @@
 					"EmptySection": {
 						"FooterVisible": false
 					},
-					"Cards": [						
-						{
-							"_Type": "Control.Type.ObjectCard",
-							"_Name": "ObjectCard24",
-							"Visible": true,
-							"Title": "$(L,reminders)",
-							"Subhead": "/SAPAssetManager/Rules/OverviewPage/OverviewPageRemindersCount.js",
-							"DetailImage": "/SAPAssetManager/Images/reminders.android.dark.png",
-							"DetailImageIsCircular": true,
-							"OnPress": "/SAPAssetManager/Actions/Reminders/RemindersListViewNav.action",
-							"PrimaryAction": {
-								"Visible": false
-							},
-							"SecondaryAction": {
-								"Visible": false
-							},
-							"Styles": {
-								"Subhead": "ovpCardTitle",
-								"Title": "ovpCardTitle",
-								"BackgroundColor": "ovpCardBG1"
-							}
-						},
+					"Cards": [
 						{
 							"_Type": "Control.Type.ObjectCard",
 							"_Name": "ObjectCard13",
@@ -389,7 +426,6 @@
 								"BackgroundColor": "ovpCardBG1"
 							}
 						},
-
 						{
 							"_Type": "Control.Type.ObjectCard",
 							"_Name": "ObjectCard14",
@@ -411,8 +447,6 @@
 								"BackgroundColor": "ovpCardBG1"
 							}
 						}
-
-
 					],
 					"Layout": {
 						"LayoutType": "HorizontalScroll"

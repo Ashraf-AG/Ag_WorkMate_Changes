@@ -1,0 +1,134 @@
+
+{
+  "_Type": "Page",
+  "_Name": "CalendarAndWOPage",
+  "Caption": "Calendar Work Orders",
+
+  "Controls": [
+    {
+      "_Type": "Control.Type.SectionedTable",
+      "_Name": "MainTable",
+
+      "Sections": [
+        {
+          "_Type": "Section.Type.Calendar",
+          "_Name": "CalendarSection",
+          "CalendarType": "Week",
+          "StartDayOfWeek": "Mon",
+          "IsPersistentSelection": false,
+
+          "Event": {
+            "IndicatorName": "/SmartInspections/Rules/2405/OverView/GetIndicatorName.js"
+          },
+
+          "Indicators": [
+            {
+              "_Name": "DueDateIndicator",
+              "Title": "Due Date",
+              "Icon": "font://&#xe011;",
+              "Styles": {
+                "Icon": "OrangeColor"
+              }
+            }
+          ],
+
+          "Targets": [
+            {
+              "EntitySet": "MyWorkOrderHeaders",
+              "Service": "/SAPAssetManager/Services/AssetManager.service",
+              "DateProperties": ["DueDate"]
+            },
+            {
+              "EntitySet": "MyWorkOrderOperations",
+              "Service": "/SAPAssetManager/Services/AssetManager.service",
+              "DateProperties": [
+                "SchedEarliestStartDate",
+                "SchedEarliestEndDate"
+              ]
+            }
+          ],
+
+          "SelectedDate": "#Page:CalendarAndWOPage/#ClientData/#Property:SelectedDate",
+          "OnSelectedDateChange": "/SmartInspections/Rules/2405/OverView/OnDateSelect/OnDateSelecteSamplePage.js"
+        },
+
+        {
+          
+     
+		 "Search": {
+        "Enabled": "/SAPAssetManager/Rules/WorkOrders/WorkOrdersSearchEnabled.js",
+        "Delay": 500,
+        "MinimumCharacterThreshold": 3,
+        "Placeholder": "$(L,search)",
+        "BarcodeScanner": true
+      },
+
+      "Header": {
+        "UseTopPadding": false
+      },
+
+      "EmptySection": {
+        "Caption": "/SAPAssetManager/Rules/WorkOrders/NoWorkOrdersCaption.js"
+      },
+
+          "ObjectCell": {
+            "_Type": "Fragment",
+            "Fragment": "/SAPAssetManager/Pages/Fragments/WorkOrder/WorkOrderObjectCell.fragment",
+            "Properties": {
+              "Description": "/SAPAssetManager/Rules/WorkOrders/ListView/WorkOrderListViewDescription.js",
+              "ContextMenu": {
+                "PerformFirstActionWithFullSwipe": true,
+                "Items": "/SAPAssetManager/Rules/WorkOrders/WorkOrderObjectCellContextMenuItems.js",
+                "LeadingItems": "/SAPAssetManager/Rules/ContextMenuLeadingItems.js",
+                "TrailingItems": "/SAPAssetManager/Rules/ContextMenuTrailingItems.js"
+              }
+            }
+          },
+		  
+          "Target": {
+            "EntitySet": "MyWorkOrderHeaders",
+            "Service": "/SAPAssetManager/Services/AssetManager.service",
+            "QueryOptions": "/SmartInspections/Rules/2405/OverView/CalanderWorkOrderFilter.js"
+          },
+		   "_Type": "Section.Type.ObjectTable",
+          "_Name": "WOListSection"
+
+        }
+		
+      ]
+    }
+  ],
+
+  "OnLoaded": "/SmartInspections/Rules/2405/OverView/CalendarOnLoaded.js",
+
+  "ActionBar": {
+    "Items": [
+      "/SAPAssetManager/Pages/Fragments/SyncButton.fragment",
+      {
+        "Position": "Right",
+        "SystemItem": "Add",
+        "Text": "$(L,add)",
+        "Visible": "/SAPAssetManager/Rules/UserAuthorizations/WorkOrders/EnableWorkOrderCreate.js",
+        "OnPress": "/SAPAssetManager/Rules/WorkOrders/CreateUpdate/WorkOrderCreateNav.js"
+      },
+      {
+        "Position": "Right",
+        "Text": "$(L,workorders_assign)",
+        "Visible": "/SAPAssetManager/Rules/Supervisor/SupervisorRole/IsSupervisorSectionVisibleForWO.js",
+        "OnPress": "/SAPAssetManager/Actions/Supervisor/Assign/WorkOrderAssignNav.action"
+      },
+      {
+        "Position": "Right",
+        "Icon": "$(PLT,'',/SAPAssetManager/Images/filter.android.png,'',/SAPAssetManager/Images/filter.android.png)",
+        "Caption": "/SAPAssetManager/Rules/Filter/FilterButtonCaption.js",
+        "OnPress": "/SAPAssetManager/Actions/WorkOrders/WorkOrderFilter.action"
+      },
+      {
+        "Position": "Right",
+        "Text": "$(L, online_search)",
+        "OnPress": "/SAPAssetManager/Rules/OnlineSearch/WorkOrders/OnlineSearchFromWorkOrdersNav.js",
+        "Visible": "/SAPAssetManager/Rules/OnlineSearch/IsOnlineSearchEnabled.js"
+      }
+    ]
+  }
+}

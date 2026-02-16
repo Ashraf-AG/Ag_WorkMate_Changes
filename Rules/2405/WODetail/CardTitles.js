@@ -19,8 +19,7 @@ export default function CardTitles(clientAPI, psCallFrom) {
                 sTitle = sTitle.replace("{0}", count);
                 return sTitle;
             });
-
-        case "INSP_HISTORY":
+           case "INSP_HISTORY":
             sTitle = "Inspection History ({0})";
             var oInspHist = InspHistCount(workOrderContextAPI);
             return oInspHist.then(function (count) {

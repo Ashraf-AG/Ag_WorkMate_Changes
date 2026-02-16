@@ -17,5 +17,5 @@ export default function onPressInspections(clientAPI) {
     appClientData.triggeredFrom = "INSPECTIONS";
 
     //Calling the WO List View Action:
-    clientAPI.executeAction('/SmartInspections/Actions/WorkMate/SIInspectionToWOList.action');
+    clientAPI.executeAction('/SmartInspections/Actions/WorkMate/SIInspectionToWOList2Checklist.action');
 }

@@ -1,0 +1,9 @@
+{
+	"_Type": "Action.Type.Navigation",
+	"ActionResult": {
+		"_Name": "WeekelyCalender"
+	},
+	"PageToOpen": "/SmartInspections/Pages/2405/Overview/calendarfinal.page",
+	"ClearHistory": false,
+	"NavigationType": "Inner"
+}

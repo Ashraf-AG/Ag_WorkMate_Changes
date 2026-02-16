@@ -1,0 +1,98 @@
+{  
+
+"OnLoaded": "/SmartInspections/Rules/2405/OverView/CalendarOnLoaded.js",
+	"Controls": [
+		{
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable",
+			"Sections": [
+				{
+					"Styles": {
+						"Calendar": "Calendar",
+						"ExpandableHandle": "CalendarExpandableHandle",
+						"Buttons": "CalendarButtons",
+						"InnerMonthLabel": "CalendarInnerMonthLabel",
+						"WeekDayLabel": "CalendarWeekDayLabel",
+						"LegendLabel": "LegendLabel",
+						"Header": "CalendarHeader",
+						"Dates": "CalendarDates"
+					},
+					"_Type": "Section.Type.Calendar",
+					"_Name": "CalendarSection1",
+					"Header": {
+						"_Type": "SectionCommon.Type.Header",
+						"_Name": "SectionCommonTypeHeader0",
+						"AccessoryType": "None",
+						"UseTopPadding": true,
+						"Caption": "Calendar Section"
+					},
+					"CalendarType": "Week",
+					"StartDayOfWeek": "Mon",
+					"StartDate": "2025-01-01T00:00:00Z",
+				
+					"IsPersistentSelection": true,
+					"Indicators": [
+						{
+							"Icon": "font://&#xe011;",
+							"Title": "Due Date",
+							"Styles": {
+								"Icon": "OrangeColor"
+							},
+							"_Name": "DueDateIndicator"
+						},
+						{
+							"Icon": "/MDKDevApp/Images/icon.png",
+							"Title": "Start Date",
+							"_Name": "StartDateIndicator"
+						}
+					],
+					"Event": {
+						"IndicatorName": "/SmartInspections/Rules/2405/OverView/GetIndicatorName.js"
+					},
+					"Targets": [
+						{
+							"EntitySet": "MyWorkOrderHeaders",
+							"Service": "/SAPAssetManager/Services/AssetManager.service",
+							"QueryOptions": "$filter=OrderType ne 'PM02'",
+							"DateProperties": [
+								"CreationDate",
+								"DueDate"
+							]
+						},
+						{
+							"EntitySet": "MyWorkOrderOperations",
+							"Service": "/SAPAssetManager/Services/AssetManager.service",
+							"DateProperties": [
+								"SchedEarliestStartDate",
+								"SchedEarliestEndDate"
+							]
+						}
+					],
+		             "SelectedDate": "#Page:CalendarDynamicPage/#ClientData/#Property:SelectedDate",
+					"OnSelectedDateChange": "/SmartInspections/Rules/2405/OverView/OnDateSelect/OnDateSelect.js"
+				}
+			],
+			"FilterFeedbackBar": {
+				"ShowAllFilters": false,
+				"_Type": "Control.Type.FilterFeedbackBar"
+			}
+		}
+	],
+	"_Type": "Page",
+	"_Name": "CalendarDynamicPage",
+	"Caption": "Calendar Section",
+	"PrefersLargeCaption": true,
+	"ActionBar": {
+		"Items": [
+			{
+				"_Name": "ActionBarItem0",
+				"Caption": "Get Date",
+				"Position": "right",
+				"IsIconCircular": false,
+				"OnPress": "/MDKDevApp/Rules/Calendar/GetSelectedDate.js"
+			}
+		],
+		"_Name": "ActionBar0"
+	}
+}
+	

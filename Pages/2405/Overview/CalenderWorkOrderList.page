@@ -1,0 +1,41 @@
+{
+  "_Type": "Page",
+  "_Name": "WorkOrderList",
+  "Controls": [
+    {
+      "_Type": "Control.Type.SectionedTable",
+      "Sections": [
+        {
+          "_Type": "Section.Type.ObjectTable",
+          "NoDataText": "No Work Orders available for this date 📅",
+          "Target": {
+            "EntitySet": "MyWorkOrderHeaders",
+            "Service": "/SAPAssetManager/Services/AssetManager.service",
+            "QueryOptions": "/SmartInspections/Rules/2405/OverView/CalanderWorkOrderFilter.js"
+          },
+          "ObjectCell": {
+            "_Type": "Fragment",
+						"Fragment": "/SAPAssetManager/Pages/Fragments/WorkOrder/WorkOrderObjectCell.fragment",
+						"Properties": {
+							"Description": "/SAPAssetManager/Rules/WorkOrders/ListView/WorkOrderListViewDescription.js",
+							"ContextMenu": {
+								"PerformFirstActionWithFullSwipe": true,
+								"Items": "/SAPAssetManager/Rules/WorkOrders/WorkOrderObjectCellContextMenuItems.js",
+								"LeadingItems": "/SAPAssetManager/Rules/ContextMenuLeadingItems.js",
+								"TrailingItems": "/SAPAssetManager/Rules/ContextMenuTrailingItems.js"
+							}
+						}
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+
+
+
+
+
+

@@ -25,6 +25,8 @@ export default function SIWorkOrderListViewCaption(clientAPI) {
         sTitle = sTitle.replace("{0}", appClientData._countWorkOrder);//set in cardTitles
 
         return sTitle;
+    }
+}
 
         // return WOCountQuery(clientAPI).then(function (stdODataQuery) {
         //     //   let stdOrdCount = clientAPI.count('/SAPAssetManager/Services/AssetManager.service', 'MyWorkOrderHeaders', stdODataQuery);
@@ -36,5 +38,11 @@ export default function SIWorkOrderListViewCaption(clientAPI) {
         //         return sTitle;
         //     });
         // });
-    }
-}
+
+
+        //Ashraf change
+
+    
+// Ashraf change
+    
+

@@ -1,0 +1,7 @@
+{
+	"_Type": "Action.Type.Navigation",
+	"ActionResult": {
+		"_Name": "SIInspectionTOWOList2Checklist"
+	},
+	"PageToOpen": "/SmartInspections/Pages/2405/WorkOrderListView2Checklist.page"
+}

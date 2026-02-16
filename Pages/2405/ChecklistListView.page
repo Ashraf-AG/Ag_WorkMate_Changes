@@ -1,0 +1,24 @@
+
+{
+  "_Type": "Page",
+  "_Name": "ChecklistListView",
+  "Caption": "ChecklistListView",
+  "PrefersLargeCaption": true,
+  "Controls": [
+    {
+      "_Type": "Control.Type.SectionedTable",
+      "_Name": "SectionedTable0",
+      "Sections": [
+        {
+          "_Type": "Fragment",
+          "Fragment": "/SAPAssetManager/Pages/Fragments/WorkOrder/ChecklistSection.fragment",
+          "Properties": {
+            "ObjectCell": {
+              "DetailImage": "$(PLT, /SAPAssetManager/Images/DetailImages/Checklist_Smartform.png, /SAPAssetManager/Images/DetailImages/Checklist_Smartform.android.png)"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

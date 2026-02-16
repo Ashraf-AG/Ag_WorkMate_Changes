@@ -208,7 +208,6 @@
 						"MaxItemCount": 2
 					}
 				},
-
 				{
 					"Separators": {
 						"ControlSeparator": false
@@ -450,16 +449,14 @@
 								"BackgroundColor": "wdCardBG6"
 							}
 						},
-						
 						{
 							"_Type": "Control.Type.ObjectCard",
 							"_Name": "ObjectCardSI",
 							"Visible": "/SmartInspections/Rules/WOexistInSI_Open.js",
-							"Title": "/SmartInspections/Rules/2405/WODetail/SICount.js",
+							"Title": "/SmartInspections/Rules/2405/SI/InspectionsTitleCount.js",
 							"DetailImage": "/SAPAssetManager/Images/stocksearch.android.dark.png",
 							"DetailImageIsCircular": true,
-							"OnPress": "/SmartInspections/Rules/2405/WODetail/onPressSI.js",
-							"OverflowButtons": [],
+							"OnPress": "/SmartInspections/Rules/2405/SI/onPressInspections.js",
 							"PrimaryAction": {
 								"Style": "",
 								"Title": "Primary",
@@ -484,7 +481,6 @@
 							"DetailImage": "/SmartInspections/Images/InspHistory-removebg-preview.png",
 							"DetailImageIsCircular": true,
 							"OnPress": "/SmartInspections/Rules/2405/WODetail/onPressSI.js",
-							"OverflowButtons": [],
 							"PrimaryAction": {
 								"Style": "",
 								"Title": "Primary",
@@ -499,6 +495,26 @@
 								"Subhead": "wdCardTextColor7",
 								"Title": "wdCardTitle",
 								"BackgroundColor": "wdCardBG7"
+							}
+						},
+						{
+							"_Type": "Control.Type.ObjectCard",
+							"_Name": "ObjectCard3",
+							"Visible": "/SmartInspections/Rules/2405/CheckListCardVisible.js",
+							"Title": "Check List",
+							"DetailImage": "/SAPAssetManager/Images/Checklists.dark.png",
+							"DetailImageIsCircular": false,
+							"OnPress": "/SAPAssetManagerExt/Rules/WorkOrder/OnPressCheckListDet.js",
+							"PrimaryAction": {
+								"Visible": false
+							},
+							"SecondaryAction": {
+								"Visible": false
+							},
+							"Styles": {
+								"Subhead": "wdSHText",
+								"Title": "wdCardTitle",
+								"BackgroundColor": "wdCardBG1"
 							}
 						},
 						{
@@ -545,24 +561,6 @@
 	"OnReturning": "/SAPAssetManager/Rules/WorkOrders/Details/WorkOrderDetailsOnPageReturning.js",
 	"ActionBar": {
 		"Items": "/SAPAssetManager/Pages/Fragments/WorkOrder/WorkOrderDetails/ActionBarItems.fragment",
-		"_Name": "ActionBar1"
-	},
-	  "ToolBar": {
-        "Visible": "/SAPAssetManager/Rules/WorkOrders/Details/WorkOrderDetailsToolbarVisibility.js",
-        "Controls": {
-            "_Type": "Fragment",
-            "Fragment": "/SAPAssetManager/Pages/Fragments/WorkOrder/WorkOrderDetails/ToolBarControls.fragment",
-            "Properties": {
-                "#Name:WorkOrderDetailsPageTbI0": {
-                    "_Name": "WorkOrderDetailsWithObjectCardsPageTbI0"
-                },
-                "#Name:WorkOrderDetailsPageTbI1": {
-                    "_Name": "WorkOrderDetailsWithObjectCardsPageTbI1"
-                },
-                "#Name:WorkOrderDetailsPageTbI2": {
-                    "_Name": "WorkOrderDetailsWithObjectCardsPageTbI2"
-                }
-            }
-        }
-    }
+		"_Name": "ActionBar0"
+	}
 }
