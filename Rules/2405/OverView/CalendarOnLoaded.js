@@ -1,12 +1,4 @@
 
-// export default function CalendarOnLoaded(clientAPI) {
-//   const pageProxy = clientAPI.getPageProxy();
-
-//   // DO NOT preselect anything initially
-//   pageProxy.getClientData().SelectedDate = null;
-// }not
-
-
 export default function CalendarOnLoaded(clientAPI) {
   const pageProxy = clientAPI.getPageProxy();
 
@@ -24,24 +16,4 @@ export default function CalendarOnLoaded(clientAPI) {
   const table = pageProxy.getControl('MainTable');
   table.redraw();
 }
-
-
-// export default function CalendarOnLoaded(clientAPI) {
-//   const pageProxy = clientAPI.getPageProxy();
-
-//   const today = new Date();
-//   const y = today.getFullYear();
-//   const m = String(today.getMonth() + 1).padStart(2, '0');
-//   const d = String(today.getDate()).padStart(2, '0');
-
-//   // Initial load → today selected
-//   pageProxy.getClientData().SelectedDate = `${y}-${m}-${d}`;
-
-//   // Allow selection only for first load
-//   pageProxy.getClientData().IsUserSelection = true;
-
-//   pageProxy.getControl('MainTable').redraw();
-// }
-
-
 

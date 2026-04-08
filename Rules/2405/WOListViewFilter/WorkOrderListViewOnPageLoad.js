@@ -17,10 +17,10 @@
 //     libCom.removeStateVariable(pageClientAPI, 'SupervisorAssignmentFilter');
 // }
 
-import Logger from '../../Log/Logger';
-import WOListCaption from '../WorkOrderListViewCaption';
-import libCom from '../../Common/Library/CommonLibrary';
-import FilterSettings from '../../Filter/FilterSettings';
+import Logger from '../../../../SAPAssetManager/Rules/Log/Logger';
+import WOListCaption from '../../../../SAPAssetManager/Rules/WorkOrders/WorkOrderListViewCaption';
+import libCom from '../../../../SAPAssetManager/Rules/Common/Library/CommonLibrary';
+import FilterSettings from '../../../../SAPAssetManager/Rules/Filter/FilterSettings';
 
 export default async function WorkOrderListViewOnPageLoad(pageClientAPI) {
 

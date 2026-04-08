@@ -4,10 +4,10 @@
 */
 
 
-import libCom from '../../Common/Library/CommonLibrary';
-import libMobile from '../../MobileStatus/MobileStatusLibrary';
-import MyWorkSectionFilterQuery from '../../OverviewPage/MyWorkSection/MyWorkSectionFilterQuery';
-import SupervisorLibrary from '../../Supervisor/SupervisorLibrary';
+import libCom from '../../../../SAPAssetManager/Rules/Common/Library/CommonLibrary';
+import libMobile from '../../../../SAPAssetManager/Rules/MobileStatus/MobileStatusLibrary';
+import MyWorkSectionFilterQuery from '../../../../SAPAssetManager/Rules/OverviewPage/MyWorkSection/MyWorkSectionFilterQuery';
+import SupervisorLibrary from '../../../../SAPAssetManager/Rules/Supervisor/SupervisorLibrary';
 
 export default async function WorkOrdersListViewDefaultFilters(context) {
     let filters = [];
